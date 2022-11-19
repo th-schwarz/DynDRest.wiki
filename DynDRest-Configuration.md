@@ -1,4 +1,4 @@
-A full configuration:
+A full configuration with the default seettings:
 
 ```yaml
 ## server settings
@@ -36,6 +36,8 @@ domainrobot:
   autodns:
     context: 4
     url: https://api.autodns.com/v1
+
+# ---------------------- non-default section -------------------
     password: pwd_t
     user: user_t
   zones:
