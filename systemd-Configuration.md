@@ -15,7 +15,7 @@ SuccessExitStatus=143
 WantedBy=multi-user.target
 ```
 
-Imporant: The path to the jar file and to the logback configuration file must be adapted!
+Imporant: Don't forget to customize user, group, the path to the jar file and to the logback configuration file!
 
 # status output
 
