@@ -1,4 +1,4 @@
-A full Configuration
+A full configuration;
 
 ```yaml
 ## server settings
