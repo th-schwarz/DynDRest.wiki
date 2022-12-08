@@ -14,7 +14,7 @@ The common application logging and the update logging is handled by Logback! For
         <appender name="file" class="ch.qos.logback.core.rolling.RollingFileAppender">
                 <file>${log_path}/dyndrest.log</file>
                 <encoder>
-                        <pattern>%d{HH:mm:ss.SSS} [%t] %-5level %logger{50} - %msg%n</pattern>
+                        <pattern>%d [%t] %-5level %logger{50} - %msg%n</pattern>
                 </encoder>
                 <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
                         <fileNamePattern>${log_path}/dyndrest-%d{yyyy-MM-dd}.log.gz</fileNamePattern>
