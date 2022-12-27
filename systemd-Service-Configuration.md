@@ -30,13 +30,13 @@ Imporant: Don't forget to customize user, group, the path to the jar file and to
              ├─670 /bin/bash /opt/dyndrest/dyndrest.jar --logging.config=/opt/dyndrest/logback.xml
              └─839 /usr/bin/java -Dsun.misc.URLClassPath.disableJarChecking=true -jar /opt/dyndrest/dyndrest-0.1-SNAPSHOT.jar --logging.config=/opt/dyndrest/log>
 
-Dec 11 12:43:06 mail.mein-email-fach.de systemd[1]: Started DynDRest - A simple REST-service for dynamic DNS..
-Dec 11 12:43:09 mail.mein-email-fach.de dyndrest.jar[839]:   ____              ____  ____           _
-Dec 11 12:43:09 mail.mein-email-fach.de dyndrest.jar[839]:  |  _ \ _   _ _ __ |  _ \|  _ \ ___  ___| |_
-Dec 11 12:43:09 mail.mein-email-fach.de dyndrest.jar[839]:  | | | | | | | '_ \| | | | |_) / _ \/ __| __|
-Dec 11 12:43:09 mail.mein-email-fach.de dyndrest.jar[839]:  | |_| | |_| | | | | |_| |  _ <  __/\__ \ |_
-Dec 11 12:43:09 mail.mein-email-fach.de dyndrest.jar[839]:  |____/ \__, |_| |_|____/|_| \_\___||___/\__|
-Dec 11 12:43:09 mail.mein-email-fach.de dyndrest.jar[839]:         |___/
-Dec 11 12:43:09 mail.mein-email-fach.de dyndrest.jar[839]: Version: 0.1-SNAPSHOT
-Dec 11 12:43:09 mail.mein-email-fach.de dyndrest.jar[839]: :: Spring Boot (v2.7.5) ::
+Dec 11 12:43:06 systemd[1]: Started DynDRest - A simple REST-service for dynamic DNS..
+Dec 11 12:43:09 dyndrest.jar[839]:   ____              ____  ____           _
+Dec 11 12:43:09 dyndrest.jar[839]:  |  _ \ _   _ _ __ |  _ \|  _ \ ___  ___| |_
+Dec 11 12:43:09 dyndrest.jar[839]:  | | | | | | | '_ \| | | | |_) / _ \/ __| __|
+Dec 11 12:43:09 dyndrest.jar[839]:  | |_| | |_| | | | | |_| |  _ <  __/\__ \ |_
+Dec 11 12:43:09 dyndrest.jar[839]:  |____/ \__, |_| |_|____/|_| \_\___||___/\__|
+Dec 11 12:43:09 dyndrest.jar[839]:         |___/
+Dec 11 12:43:09 dyndrest.jar[839]: Version: 0.1-SNAPSHOT
+Dec 11 12:43:09 dyndrest.jar[839]: :: Spring Boot (v2.7.5) ::
 ```
